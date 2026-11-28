@@ -1,3 +1,10 @@
+# Zephyr Parks
+
+🎢 A Theme Park and Water Park Ticket Booking & Fast-Pass System.
+
+## 🌐 Live Demo
+
+[Visit Zephyr Parks](https://salman-tech07.github.io/Zephyr-parks/)
 # Zephyr Parks: Theme Park and Water Park Ticket Booking and Rides Fast-Pass System
 
 A responsive web app where visitors buy entry for **Zephyr Land** (theme park), **Lagoon Cove** (water park) or a combo ticket, then reserve **Fast-Pass** time windows for individual rides.
